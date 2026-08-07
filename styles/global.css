@@ -20,7 +20,7 @@
 :root{
 --bg-color: #09090b;
 --surface-color:#18181b;
---strke-color:#27272A;
+--stroke-color:#27272A;
 --text-color-primary:#f4f4f5;
 --text-color-secundary:#a1a1aa;
 --brand-color-primary:#f7b733;
@@ -98,7 +98,7 @@ a{
 a:hover{
 background: linear-gradient(90deg,
 var(--brand-color-secondary) 0%,
-var(--brans-color-primary) 100%
+var(--brand-color-primary) 100%
 );
 
 
