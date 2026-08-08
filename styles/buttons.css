@@ -64,7 +64,7 @@ padding: .75rem 1.5rem;
 
 
 
-.btn[area-label]
+.btn[aria-label]
 {
 position: relative;
 
@@ -73,7 +73,7 @@ position: relative;
 
 content: "";
 position: absolute;
-inset: 1.5px;
+inset: 1px;
 border-radius: inherit;
 background-color: var(--bg-color);
 
@@ -84,7 +84,7 @@ background-color: var(--bg-color);
 
 &::after{
 
-    content: attr(area-label);
+    content: attr(aria-label);
     background: var(--btn-bg-color);
     -webkit-background-clip: text;
     background-clip: text;
